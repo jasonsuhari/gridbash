@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img" aria-labelledby="chart-title chart-description">
   <title id="chart-title">jasonsuhari/gridbash GitHub star history</title>
-  <desc id="chart-description">Cumulative GitHub stars from Jul 5, 2026 through Dec 7, 2026. Current total: 132 stars.</desc>
+  <desc id="chart-description">Cumulative GitHub stars from Jul 5, 2026 through Dec 8, 2026. Current total: 132 stars.</desc>
   <defs>
     <linearGradient id="area-gradient" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.38" />
@@ -33,7 +33,7 @@
   </style>
   <rect class="background" width="960" height="480" rx="18" />
   <text class="title" x="72" y="38">Star history</text>
-  <text class="subtitle" x="72" y="61">jasonsuhari/gridbash · updated 2026-12-07</text>
+  <text class="subtitle" x="72" y="61">jasonsuhari/gridbash · updated 2026-12-08</text>
   <line class="grid" x1="72" y1="412.00" x2="918" y2="412.00" />
 <text class="axis-label" x="58" y="417.00" text-anchor="end">0</text>
 <line class="grid" x1="72" y1="345.20" x2="918" y2="345.20" />
@@ -49,15 +49,15 @@
   <line class="grid vertical" x1="72.00" y1="78" x2="72.00" y2="412" />
 <text class="axis-label" x="72.00" y="442" text-anchor="middle">Jul 5, 2026</text>
 <line class="grid vertical" x1="283.50" y1="78" x2="283.50" y2="412" />
-<text class="axis-label" x="283.50" y="442" text-anchor="middle">Aug 12, 2026</text>
+<text class="axis-label" x="283.50" y="442" text-anchor="middle">Aug 13, 2026</text>
 <line class="grid vertical" x1="495.00" y1="78" x2="495.00" y2="412" />
-<text class="axis-label" x="495.00" y="442" text-anchor="middle">Sep 20, 2026</text>
+<text class="axis-label" x="495.00" y="442" text-anchor="middle">Sep 21, 2026</text>
 <line class="grid vertical" x1="706.50" y1="78" x2="706.50" y2="412" />
-<text class="axis-label" x="706.50" y="442" text-anchor="middle">Oct 29, 2026</text>
+<text class="axis-label" x="706.50" y="442" text-anchor="middle">Oct 30, 2026</text>
 <line class="grid vertical" x1="918.00" y1="78" x2="918.00" y2="412" />
-<text class="axis-label" x="918.00" y="442" text-anchor="middle">Dec 7, 2026</text>
-  <path d="M 72.00,412.00 L 88.37,389.73 L 93.83,376.37 L 99.29,360.79 L 104.75,347.43 L 110.21,338.52 L 115.66,309.57 L 121.12,273.95 L 126.58,216.05 L 132.04,175.97 L 137.50,164.84 L 142.95,140.35 L 153.87,135.89 L 252.12,133.67 L 312.15,131.44 L 323.07,129.21 L 415.86,126.99 L 443.15,122.53 L 639.64,120.31 L 836.13,118.08 L 918.00,118.08 L 918.00,412.00 L 72,412.00 Z" fill="url(#area-gradient)" />
-  <path class="line" d="M 72.00,412.00 L 88.37,389.73 L 93.83,376.37 L 99.29,360.79 L 104.75,347.43 L 110.21,338.52 L 115.66,309.57 L 121.12,273.95 L 126.58,216.05 L 132.04,175.97 L 137.50,164.84 L 142.95,140.35 L 153.87,135.89 L 252.12,133.67 L 312.15,131.44 L 323.07,129.21 L 415.86,126.99 L 443.15,122.53 L 639.64,120.31 L 836.13,118.08 L 918.00,118.08" />
+<text class="axis-label" x="918.00" y="442" text-anchor="middle">Dec 8, 2026</text>
+  <path d="M 72.00,412.00 L 88.27,389.73 L 93.69,376.37 L 99.12,360.79 L 104.54,347.43 L 109.96,338.52 L 115.38,309.57 L 120.81,273.95 L 126.23,216.05 L 131.65,175.97 L 137.08,164.84 L 142.50,140.35 L 153.35,135.89 L 250.96,133.67 L 310.62,131.44 L 321.46,129.21 L 413.65,126.99 L 440.77,122.53 L 636.00,120.31 L 831.23,118.08 L 918.00,118.08 L 918.00,412.00 L 72,412.00 Z" fill="url(#area-gradient)" />
+  <path class="line" d="M 72.00,412.00 L 88.27,389.73 L 93.69,376.37 L 99.12,360.79 L 104.54,347.43 L 109.96,338.52 L 115.38,309.57 L 120.81,273.95 L 126.23,216.05 L 131.65,175.97 L 137.08,164.84 L 142.50,140.35 L 153.35,135.89 L 250.96,133.67 L 310.62,131.44 L 321.46,129.21 L 413.65,126.99 L 440.77,122.53 L 636.00,120.31 L 831.23,118.08 L 918.00,118.08" />
   <circle class="point" cx="918.00" cy="118.08" r="6" filter="url(#glow)" />
   <text class="count" x="906.00" y="104.08" text-anchor="end">132 ★</text>
 </svg>
